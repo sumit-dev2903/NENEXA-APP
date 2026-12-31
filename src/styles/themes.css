@@ -1,0 +1,28 @@
+:root {
+  --ivory: #f2eee7;
+  --black: #171717;
+  --gold: #c5a875;
+  --white: #ffffff;
+  --silver: #a6a6a6;
+  --charcoal: #38342f;
+}
+
+.light-theme {
+  --bg: var(--ivory);
+  --surface: var(--white);
+  --text: var(--black);
+  --muted: #858078;
+  --border: #e7e0d5;
+  --accent: var(--gold);
+  --sidebar-bg: #fbfaf7;
+}
+
+.dark-theme {
+  --bg: #171717;
+  --surface: #222222;
+  --text: #f5f1e9;
+  --muted: #a6a19a;
+  --border: #38342f;
+  --accent: #c5a875;
+  --sidebar-bg: #1d1d1d;
+}
